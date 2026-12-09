@@ -306,7 +306,26 @@ p, li, a, button, small, span, strong { overflow-wrap: break-word; }
   margin-top: 38px;
 }
 
-.hero-meta { color: var(--muted); font-size: 12px; }
+.hero-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.hero-stack li {
+  padding: 5px 11px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--text);
+  font-size: 13px;
+}
+.project-methods {
+  margin: 18px 0 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
 .hero-ui-link { display: inline-grid; gap: 2px; padding: 8px 0; color: var(--green); }
 .hero-ui-link strong { color: var(--ink); font-size: 14px; font-weight: 760; }
 .hero-ui-link span { font-size: 12px; }
@@ -1471,7 +1490,6 @@ p, li, a, button, small, span, strong { overflow-wrap: break-word; }
   .hero h1 { font-size: clamp(36px, 9.9vw, 46px); }
   .hero-lead { font-size: 16px; }
   .hero-actions .button { width: 100%; justify-content: space-between; }
-  .hero-meta { font-size: 11px; }
   .hero-stage figcaption { display: grid; gap: 3px; }
   .proof-strip { grid-template-columns: 1fr; }
   .proof-item { min-height: 132px; }
