@@ -13,7 +13,8 @@
   <title>Склад 15 — приёмка на ТСД с защитой от ошибок</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="styles-v2.css?v=20261209">
-  <link rel="stylesheet" href="sklad-case.css?v=1">
+  <link rel="stylesheet" href="sklad-visuals.css?v=20261020">
+  <link rel="stylesheet" href="sklad-case.css?v=2">
 </head>
 <body class="sklad-case">
   <a class="skip-link" href="#main">Перейти к содержанию</a>
@@ -21,7 +22,7 @@
     <div class="nav-wrap">
       <a class="wordmark" href="index.html" aria-label="Юрий Пылёв, на главную">
         <span class="wordmark-mark"><img src="assets/yury-avatar.jpg" width="512" height="512" alt=""></span>
-        <span class="wordmark-role">Юрий Пылёв</span>
+        <span class="wordmark-role">Продуктовый дизайнер</span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Меню</button>
       <nav class="site-nav" id="site-nav" aria-label="Навигация по кейсу">
@@ -34,149 +35,168 @@
     </div>
   </header>
 
-  <main id="main" class="container">
-    <section class="sklad-summary" aria-labelledby="case-title">
-      <p class="sklad-label">Склад 15 / Mobile SMARTS / Клеверенс</p>
-      <h1 id="case-title">Приёмка на ТСД<br>с защитой от ошибок</h1>
-      <p class="sklad-lead">Я спроектировал приёмку так, чтобы неверный скан не менял учёт, расхождение уходило на проверку, а оператор сразу видел, что делать дальше. Цель — меньше пересортицы и ручных исправлений, предсказуемое время приёмки.</p>
-      <p class="sklad-role">Роль — продуктовый и промышленный UX/UI-дизайнер.</p>
-      <ul class="sklad-summary-links" aria-label="Ключевые разделы">
-        <li><a href="#solution">Инженерные решения ↓</a></li>
-        <li><a href="#delivery">Контракты и приёмка ↓</a></li>
-      </ul>
+  <main id="main">
+    <section class="case-hero sklad-summary" aria-labelledby="case-title">
+      <div class="container case-hero-grid">
+        <div>
+          <p class="case-kicker">Склад 15 · Mobile SMARTS · Клеверенс</p>
+          <h1 id="case-title">Приёмка на ТСД <em>с защитой от ошибок</em></h1>
+          <p class="case-hero-lead">Я спроектировал приёмку так, чтобы неверный скан не менял учёт, расхождение уходило на проверку, а оператор сразу видел, что делать дальше. Цель — меньше пересортицы и ручных исправлений, предсказуемое время приёмки.</p>
+          <p class="sklad-role">Роль — продуктовый и промышленный UX/UI-дизайнер.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#solution">Инженерные решения <span aria-hidden="true">↓</span></a>
+            <a class="button" href="#delivery">Контракты и приёмка <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <figure class="case-hero-art hero-stage sk-home-stage">
+          <img src="assets/sklad-scan-in-context-20261020.jpg" width="853" height="1280" alt="Визуализация сканирования товара на терминале Zebra у складского стеллажа" fetchpriority="high">
+          <figcaption><span>Интерфейс в рабочем окружении</span><span>Приёмка · ТСД</span></figcaption>
+        </figure>
+      </div>
     </section>
 
-    <section class="sklad-section" id="context" aria-labelledby="facts-title">
-      <h2 class="sklad-label" id="facts-title">Фактура и ограничения</h2>
+    <section class="container sklad-context" id="context" aria-labelledby="facts-title">
+      <h2 class="section-index" id="facts-title">Фактура и ограничения</h2>
       <dl class="sklad-facts">
-        <div><dt>Платформа</dt><dd>«Склад 15» на Mobile SMARTS. Мобильное ПО для автоматизации склада.</dd></div>
-        <div><dt>Оборудование</dt><dd>Защищённые ТСД Zebra, Honeywell и Chainway. Сенсорный экран, физические клавиши и сканер.</dd></div>
-        <div><dt>Архитектура и дизайн-система</dt><dd>Сценарии приёмки, Poka-Yoke, контракты конечного автомата и компоненты в Figma.</dd></div>
-        <div><dt>Полевая проверка</dt><dd>Выезд на склад, интервью с руководителем ИТ и маркетинга, сверка сценариев с работой операторов.</dd></div>
+        <div class="v3-card v3-tone-peach"><dt>Платформа</dt><dd>«Склад 15» на Mobile SMARTS. Мобильное ПО для автоматизации склада.</dd></div>
+        <div class="v3-card v3-tone-blue"><dt>Оборудование</dt><dd>Защищённые ТСД Zebra, Honeywell и Chainway. Сенсорный экран, физические клавиши и сканер.</dd></div>
+        <div class="v3-card v3-tone-lilac"><dt>Архитектура и дизайн-система</dt><dd>Сценарии приёмки, Poka-Yoke, контракты конечного автомата и компоненты в Figma.</dd></div>
+        <div class="v3-card v3-tone-mint"><dt>Полевая проверка</dt><dd>Выезд на склад, интервью с руководителем ИТ и маркетинга, сверка сценариев с работой операторов.</dd></div>
       </dl>
     </section>
 
-    <section class="sklad-section" id="solution" aria-labelledby="solutions-title">
-      <h2 id="solutions-title">Три риска в приёмке</h2>
+    <section class="case-section-v3 v3-soft" id="solution" aria-labelledby="solutions-title">
+      <div class="container">
+        <div class="v3-heading"><p class="section-index">Инженерные решения</p><h2 id="solutions-title">Три риска в приёмке</h2></div>
 
-      <article class="sklad-argument" id="tsd-errors">
-        <h3>Подтверждать только допустимые операции</h3>
-        <dl class="sklad-reasoning">
-          <div><dt>Риск и цена ошибки</dt><dd>Если неверный скан или количество попадут в документ, смене придётся искать расхождение и исправлять остатки. Обучение помогает сориентироваться, но само по себе не блокирует ошибочную запись.</dd></div>
-          <div><dt>Инженерное решение</dt><dd>В каждом состоянии конечного автомата определены ожидаемый тип кода, допустимое действие и условие перехода. К следующему шагу можно перейти после подтверждения нужного объекта. При ошибке переход заблокирован. Это защита от ошибок на уровне правил операции, или Poka-Yoke.</dd></div>
-          <div><dt>Что меняется на экране</dt><dd>«Код не распознан» предлагает повторить скан. «Товара нет в документе» направляет позицию на отдельную проверку. В обоих случаях принятое количество сохраняется. По остальным позициям работу можно продолжить.</dd></div>
-        </dl>
-        <figure class="sklad-inset">
-          <figcaption><strong>Как расходятся два отказа</strong><span>При общем сообщении об ошибке оператору пришлось бы самому выбрать между повтором и проверкой. Здесь причина определяет доступное действие. Скан вне документа не может увеличить принятое количество.</span></figcaption>
-        </figure>
-        <div class="sklad-screens">
-          <figure>
-            <a href="assets/sklad-unrecognized-20261020.jpg"><img src="assets/sklad-unrecognized-20261020.jpg" width="480" height="800" loading="lazy" decoding="async" alt="Не распознан код. Количество сохранено, доступен повтор сканирования."></a>
-            <figcaption>Код не распознан. Повторить скан.</figcaption>
+        <article class="sklad-argument" id="tsd-errors">
+          <h3>Подтверждать только допустимые операции</h3>
+          <dl class="sklad-reasoning">
+            <div><dt>Риск и цена ошибки</dt><dd>Если неверный скан или количество попадут в документ, смене придётся искать расхождение и исправлять остатки. Обучение помогает сориентироваться, но само по себе не блокирует ошибочную запись.</dd></div>
+            <div><dt>Инженерное решение</dt><dd>В каждом состоянии конечного автомата определены ожидаемый тип кода, допустимое действие и условие перехода. К следующему шагу можно перейти после подтверждения нужного объекта. При ошибке переход заблокирован. Это защита от ошибок на уровне правил операции, или Poka-Yoke.</dd></div>
+            <div><dt>Что меняется на экране</dt><dd>«Код не распознан» предлагает повторить скан. «Товара нет в документе» направляет позицию на отдельную проверку. В обоих случаях принятое количество сохраняется. По остальным позициям работу можно продолжить.</dd></div>
+          </dl>
+          <figure class="sklad-inset">
+            <figcaption><strong>Как расходятся два отказа</strong><span>При общем сообщении об ошибке оператору пришлось бы самому выбрать между повтором и проверкой. Здесь причина определяет доступное действие. Скан вне документа не может увеличить принятое количество.</span></figcaption>
           </figure>
-          <figure>
-            <a href="assets/sklad-exception-20261020.jpg"><img src="assets/sklad-exception-20261020.jpg" width="480" height="800" loading="lazy" decoding="async" alt="Товара нет в документе. Экран предлагает отложить позицию и создать запрос на проверку."></a>
-            <figcaption>Товара нет в документе. Отложить позицию и создать запрос на проверку.</figcaption>
-          </figure>
-        </div>
-      </article>
+          <div class="sklad-screens">
+            <figure class="v3-media-card">
+              <a href="assets/sklad-unrecognized-20261020.jpg"><img src="assets/sklad-unrecognized-20261020.jpg" width="480" height="800" loading="lazy" decoding="async" alt="Не распознан код. Количество сохранено, доступен повтор сканирования."></a>
+              <figcaption>Код не распознан. Повторить скан.</figcaption>
+            </figure>
+            <figure class="v3-media-card">
+              <a href="assets/sklad-exception-20261020.jpg"><img src="assets/sklad-exception-20261020.jpg" width="480" height="800" loading="lazy" decoding="async" alt="Товара нет в документе. Экран предлагает отложить позицию и создать запрос на проверку."></a>
+              <figcaption>Товара нет в документе. Отложить позицию и создать запрос на проверку.</figcaption>
+            </figure>
+          </div>
+        </article>
 
-      <article class="sklad-argument" id="tsd-principles">
-        <h3>Считывать главное с первого взгляда</h3>
-        <dl class="sklad-reasoning">
-          <div><dt>Риск и цена ошибки</dt><dd>На небольшом экране при слабом освещении легко перепутать артикул, пропустить статус или задеть соседнюю кнопку в перчатках. Повторные сканы и исправления тормозят приёмку.</dd></div>
-          <div><dt>Инженерное решение</dt><dd>Команда, объект, количество и статус занимают постоянные места в сетке. Критический текст и фон различимы по контрасту, статус дополнительно назван словами. В артикулах и серийных номерах различаются <code>0/O</code> и <code>1/l/I</code>. Основное действие получает увеличенную зону нажатия и доступно физической клавишей там, где она предусмотрена.</dd></div>
-          <div><dt>Что меняется на экране</dt><dd>Команда «Сканируй паллету» видна первой. Номер и прогресс расположены рядом. Статус сообщает, чего ждёт терминал. Повтор скана доступен с того же экрана через сканер.</dd></div>
-        </dl>
-        <figure class="sklad-inset">
-          <figcaption><strong>Спецификация рабочего экрана в Figma</strong><span>На сетке выделены зоны команды, идентификатора и количества. В спецификации компонента — пары цветов для контраста, минимальная активная область основного действия и образец глифов <code>0/O</code>, <code>1/l/I</code>. Проверка — на целевых ТСД при слабом освещении и в перчатках.</span></figcaption>
-        </figure>
-      </article>
+        <article class="sklad-argument" id="tsd-principles">
+          <h3>Считывать главное с первого взгляда</h3>
+          <dl class="sklad-reasoning">
+            <div><dt>Риск и цена ошибки</dt><dd>На небольшом экране при слабом освещении легко перепутать артикул, пропустить статус или задеть соседнюю кнопку в перчатках. Повторные сканы и исправления тормозят приёмку.</dd></div>
+            <div><dt>Инженерное решение</dt><dd>Команда, объект, количество и статус занимают постоянные места в сетке. Критический текст и фон различимы по контрасту, статус дополнительно назван словами. В артикулах и серийных номерах различаются <code>0/O</code> и <code>1/l/I</code>. Основное действие получает увеличенную зону нажатия и доступно физической клавишей там, где она предусмотрена.</dd></div>
+            <div><dt>Что меняется на экране</dt><dd>Команда «Сканируй паллету» видна первой. Номер и прогресс расположены рядом. Статус сообщает, чего ждёт терминал. Повтор скана доступен с того же экрана через сканер.</dd></div>
+          </dl>
+          <figure class="sklad-inset">
+            <figcaption><strong>Спецификация рабочего экрана в Figma</strong><span>На сетке выделены зоны команды, идентификатора и количества. В спецификации компонента — пары цветов для контраста, минимальная активная область основного действия и образец глифов <code>0/O</code>, <code>1/l/I</code>. Проверка — на целевых ТСД при слабом освещении и в перчатках.</span></figcaption>
+          </figure>
+        </article>
 
-      <article class="sklad-argument" id="tsd-pallet">
-        <h3>Переиспользовать поведение на разных ТСД</h3>
-        <dl class="sklad-reasoning">
-          <div><dt>Риск и цена ошибки</dt><dd>Разрешения и раскладки клавиатуры у Zebra, Honeywell и Chainway различаются. Если проектировать логику для каждого варианта заново, растёт число несовместимых состояний и повторных проверок.</dd></div>
-          <div><dt>Инженерное решение</dt><dd>В Figma я свёл команду сканирования, карточку объекта и статус в общие компоненты. Варианты учитывают размер экрана и способ ввода. Сканер, сенсорное действие и назначенная клавиша отправляют события в один сценарий с одними правилами перехода.</dd></div>
-          <div><dt>Что меняется на экране</dt><dd>При переходе от паллеты к товару и затем к ячейке меняются команда, ожидаемый код и данные объекта. Места для команды, результата и действий остаются знакомыми. В разработку передаётся один контракт компонента с вариантами.</dd></div>
-        </dl>
-        <figure class="sklad-inset" id="flow">
-          <figcaption><strong>Один паттерн сканирования в трёх операциях</strong><span>Слева — паллета и прогресс приёмки. По центру — товар и принятое количество. Справа — та же паллета и команда сканировать ячейку. На каждом шаге устройство ждёт свой тип кода.</span></figcaption>
-        </figure>
-        <div class="sklad-screens sklad-screens-wide">
-          <figure>
-            <a href="assets/sklad-pallet-20261020.jpg"><img src="assets/sklad-pallet-20261020.jpg" width="480" height="800" loading="lazy" decoding="async" alt="Экран сканирования паллеты с номером документа и прогрессом приёмки."></a>
-            <figcaption>Паллета. Контекст поставки и ожидаемый тип кода.</figcaption>
+        <article class="sklad-argument" id="tsd-pallet">
+          <h3>Переиспользовать поведение на разных ТСД</h3>
+          <dl class="sklad-reasoning">
+            <div><dt>Риск и цена ошибки</dt><dd>Разрешения и раскладки клавиатуры у Zebra, Honeywell и Chainway различаются. Если проектировать логику для каждого варианта заново, растёт число несовместимых состояний и повторных проверок.</dd></div>
+            <div><dt>Инженерное решение</dt><dd>В Figma я свёл команду сканирования, карточку объекта и статус в общие компоненты. Варианты учитывают размер экрана и способ ввода. Сканер, сенсорное действие и назначенная клавиша отправляют события в один сценарий с одними правилами перехода.</dd></div>
+            <div><dt>Что меняется на экране</dt><dd>При переходе от паллеты к товару и затем к ячейке меняются команда, ожидаемый код и данные объекта. Места для команды, результата и действий остаются знакомыми. В разработку передаётся один контракт компонента с вариантами.</dd></div>
+          </dl>
+          <figure class="sklad-inset" id="flow">
+            <figcaption><strong>Один паттерн сканирования в трёх операциях</strong><span>Слева — паллета и прогресс приёмки. По центру — товар и принятое количество. Справа — та же паллета и команда сканировать ячейку. На каждом шаге устройство ждёт свой тип кода.</span></figcaption>
           </figure>
-          <figure>
-            <a href="assets/sklad-scan-in-context-20261020.jpg"><img src="assets/sklad-scan-in-context-20261020.jpg" width="853" height="1280" loading="lazy" decoding="async" alt="Визуализация приёмки товара на ТСД."></a>
-            <figcaption>Товар. Текущая позиция и принятое количество.</figcaption>
-          </figure>
-          <figure>
-            <a href="assets/sklad-location-20261020.jpg"><img src="assets/sklad-location-20261020.jpg" width="480" height="800" loading="lazy" decoding="async" alt="Экран сканирования ячейки перед размещением паллеты."></a>
-            <figcaption>Ячейка. Подтверждение места размещения.</figcaption>
-          </figure>
-        </div>
-      </article>
+          <div class="sklad-screens sklad-screens-wide">
+            <figure class="v3-media-card">
+              <a href="assets/sklad-pallet-20261020.jpg"><img src="assets/sklad-pallet-20261020.jpg" width="480" height="800" loading="lazy" decoding="async" alt="Экран сканирования паллеты с номером документа и прогрессом приёмки."></a>
+              <figcaption>Паллета. Контекст поставки и ожидаемый тип кода.</figcaption>
+            </figure>
+            <figure class="v3-media-card">
+              <a href="assets/sklad-scan-in-context-20261020.jpg"><img src="assets/sklad-scan-in-context-20261020.jpg" width="853" height="1280" loading="lazy" decoding="async" alt="Визуализация приёмки товара на ТСД."></a>
+              <figcaption>Товар. Текущая позиция и принятое количество.</figcaption>
+            </figure>
+            <figure class="v3-media-card">
+              <a href="assets/sklad-location-20261020.jpg"><img src="assets/sklad-location-20261020.jpg" width="480" height="800" loading="lazy" decoding="async" alt="Экран сканирования ячейки перед размещением паллеты."></a>
+              <figcaption>Ячейка. Подтверждение места размещения.</figcaption>
+            </figure>
+          </div>
+        </article>
+      </div>
     </section>
 
-    <section class="sklad-section" id="research" aria-labelledby="field-title">
-      <h2 id="field-title">Что проверил на складе</h2>
-      <div class="sklad-field">
-        <div id="interviews">
-          <h3>Офисный сценарий и работа смены</h3>
-          <p>На складе <a href="https://upakmarket.com/">Upakmarket</a> я поговорил с руководителем ИТ и маркетинга и сверил сценарии с работой операторов. В офисном описании операция выглядит линейно. У терминала важно определить, что оператор держит в руках, какой код он должен считать и как вернуться к приёмке после отклонения.</p>
-          <p>В интерфейсе это выражено явно. Объект сканирования назван в команде, принятое количество остаётся видимым при ошибке, для спорной позиции есть отдельное действие.</p>
-        </div>
-        <div>
-          <h3>От чего отказался</h3>
-          <p>Я убрал декоративные изображения и эффекты с рабочего экрана и оставил там данные текущей операции. Детали размещены там, где они влияют на решение. Критический статус виден сразу и не требует открытия подсказки.</p>
-          <p>Варианты для разных моделей меняют компоновку и ввод. Правила подтверждения, обработки ошибок и восстановления остаются общими.</p>
+    <section class="case-section-v3" id="research" aria-labelledby="field-title">
+      <div class="container">
+        <div class="v3-heading"><p class="section-index">Полевая проверка</p><h2 id="field-title">Что проверил на складе</h2></div>
+        <div class="v3-role-grid sklad-field">
+          <div class="v3-card" id="interviews">
+            <h3>Офисный сценарий и работа смены</h3>
+            <p>На складе <a href="https://upakmarket.com/">Upakmarket</a> я поговорил с руководителем ИТ и маркетинга и сверил сценарии с работой операторов. В офисном описании операция выглядит линейно. У терминала важно определить, что оператор держит в руках, какой код он должен считать и как вернуться к приёмке после отклонения.</p>
+            <p>В интерфейсе это выражено явно. Объект сканирования назван в команде, принятое количество остаётся видимым при ошибке, для спорной позиции есть отдельное действие.</p>
+          </div>
+          <div class="v3-card">
+            <h3>От чего отказался</h3>
+            <p>Я убрал декоративные изображения и эффекты с рабочего экрана и оставил там данные текущей операции. Детали размещены там, где они влияют на решение. Критический статус виден сразу и не требует открытия подсказки.</p>
+            <p>Варианты для разных моделей меняют компоновку и ввод. Правила подтверждения, обработки ошибок и восстановления остаются общими.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="sklad-section" id="delivery" aria-labelledby="handoff-title">
-      <h2 id="handoff-title">Передача в разработку</h2>
-      <p class="sklad-section-lead">Контракт описывает состояние, входное событие, условие перехода и видимый результат. По нему можно реализовать интерфейс и проверить, что терминал корректно обрабатывает исключения.</p>
-      <div class="sklad-table-wrap">
-        <table class="sklad-table" id="validation" role="table">
-          <caption id="tests">Переходы и критерии приёмки</caption>
-          <thead role="rowgroup">
-            <tr role="row"><th scope="col" role="columnheader">Событие</th><th scope="col" role="columnheader">Контракт состояния</th><th scope="col" role="columnheader">Критерий приёмки</th></tr>
-          </thead>
-          <tbody role="rowgroup">
-            <tr role="row">
-              <th scope="row" role="rowheader">Код считан на текущем шаге</th>
-              <td role="cell"><span class="sklad-cell-label" aria-hidden="true">Контракт состояния</span>Принимается код ожидаемого типа и контекста. Ячейку можно подтвердить на шаге размещения.</td>
-              <td role="cell"><span class="sklad-cell-label" aria-hidden="true">Критерий приёмки</span>Код товара на шаге размещения не меняет ячейку. Терминал сохраняет шаг и показывает нужное действие.</td>
-            </tr>
-            <tr role="row">
-              <th scope="row" role="rowheader">Скан не распознан или позиции нет в документе</th>
-              <td role="cell"><span class="sklad-cell-label" aria-hidden="true">Контракт состояния</span>Нераспознанный код ведёт к повтору. Для распознанной позиции вне документа открывается проверка.</td>
-              <td role="cell"><span class="sklad-cell-label" aria-hidden="true">Критерий приёмки</span>Принятое количество сохраняется в обоих случаях. Экран показывает разные причины и действия.</td>
-            </tr>
-            <tr role="row">
-              <th scope="row" role="rowheader">Повтор команды при незавершённой записи</th>
-              <td role="cell"><span class="sklad-cell-label" aria-hidden="true">Контракт состояния</span>Пока операция сохраняется, повторное подтверждение той же операции блокируется.</td>
-              <td role="cell"><span class="sklad-cell-label" aria-hidden="true">Критерий приёмки</span>Повтор с экрана или клавиши не увеличивает количество второй раз. После ответа виден результат записи.</td>
-            </tr>
-            <tr id="tsd-offline" role="row">
-              <th scope="row" role="rowheader">Ответ на подтверждение не пришёл</th>
-              <td role="cell"><span class="sklad-cell-label" aria-hidden="true">Контракт состояния</span>Пока результат записи неизвестен, интерфейс сохраняет контекст и показывает ожидание.</td>
-              <td role="cell"><span class="sklad-cell-label" aria-hidden="true">Критерий приёмки</span>Оператор видит, какой шаг остался незавершённым. Повтор после сбоя не создаёт вторую запись.</td>
-            </tr>
-            <tr role="row">
-              <th scope="row" role="rowheader">Тот же сценарий на другой модели ТСД</th>
-              <td role="cell"><span class="sklad-cell-label" aria-hidden="true">Контракт состояния</span>Используются доступные способы ввода и единые правила для допустимых действий.</td>
-              <td role="cell"><span class="sklad-cell-label" aria-hidden="true">Критерий приёмки</span>На Zebra, Honeywell и Chainway проверяются читаемость команды и кода, работа в перчатках и эквивалентность поддерживаемых способов подтверждения.</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="sklad-outcome" id="metrics">
-        <h3>Что измерять на пилоте</h3>
-        <p>Сопоставить время приёмки, число исправлений по документу и возвраты на предыдущий шаг. Для новых операторов отдельно сравнить время до первой самостоятельной приёмки.</p>
+    <section class="case-section-v3 v3-soft" id="delivery" aria-labelledby="handoff-title">
+      <div class="container">
+        <div class="v3-heading">
+          <p class="section-index">Контракты и приёмка</p>
+          <div>
+            <h2 id="handoff-title">Передача в разработку</h2>
+            <p>Контракт описывает состояние, входное событие, условие перехода и видимый результат. По нему можно реализовать интерфейс и проверить, что терминал корректно обрабатывает исключения.</p>
+          </div>
+        </div>
+        <div class="sklad-table-wrap">
+          <table class="sklad-table" id="validation" role="table">
+            <caption id="tests">Переходы и критерии приёмки</caption>
+            <thead role="rowgroup">
+              <tr role="row"><th scope="col" role="columnheader">Событие</th><th scope="col" role="columnheader">Контракт состояния</th><th scope="col" role="columnheader">Критерий приёмки</th></tr>
+            </thead>
+            <tbody role="rowgroup">
+              <tr role="row">
+                <th scope="row" role="rowheader">Код считан на текущем шаге</th>
+                <td role="cell"><span class="sklad-cell-label" aria-hidden="true">Контракт состояния</span>Принимается код ожидаемого типа и контекста. Ячейку можно подтвердить на шаге размещения.</td>
+                <td role="cell"><span class="sklad-cell-label" aria-hidden="true">Критерий приёмки</span>Код товара на шаге размещения не меняет ячейку. Терминал сохраняет шаг и показывает нужное действие.</td>
+              </tr>
+              <tr role="row">
+                <th scope="row" role="rowheader">Скан не распознан или позиции нет в документе</th>
+                <td role="cell"><span class="sklad-cell-label" aria-hidden="true">Контракт состояния</span>Нераспознанный код ведёт к повтору. Для распознанной позиции вне документа открывается проверка.</td>
+                <td role="cell"><span class="sklad-cell-label" aria-hidden="true">Критерий приёмки</span>Принятое количество сохраняется в обоих случаях. Экран показывает разные причины и действия.</td>
+              </tr>
+              <tr role="row">
+                <th scope="row" role="rowheader">Повтор команды при незавершённой записи</th>
+                <td role="cell"><span class="sklad-cell-label" aria-hidden="true">Контракт состояния</span>Пока операция сохраняется, повторное подтверждение той же операции блокируется.</td>
+                <td role="cell"><span class="sklad-cell-label" aria-hidden="true">Критерий приёмки</span>Повтор с экрана или клавиши не увеличивает количество второй раз. После ответа виден результат записи.</td>
+              </tr>
+              <tr id="tsd-offline" role="row">
+                <th scope="row" role="rowheader">Ответ на подтверждение не пришёл</th>
+                <td role="cell"><span class="sklad-cell-label" aria-hidden="true">Контракт состояния</span>Пока результат записи неизвестен, интерфейс сохраняет контекст и показывает ожидание.</td>
+                <td role="cell"><span class="sklad-cell-label" aria-hidden="true">Критерий приёмки</span>Оператор видит, какой шаг остался незавершённым. Повтор после сбоя не создаёт вторую запись.</td>
+              </tr>
+              <tr role="row">
+                <th scope="row" role="rowheader">Тот же сценарий на другой модели ТСД</th>
+                <td role="cell"><span class="sklad-cell-label" aria-hidden="true">Контракт состояния</span>Используются доступные способы ввода и единые правила для допустимых действий.</td>
+                <td role="cell"><span class="sklad-cell-label" aria-hidden="true">Критерий приёмки</span>На Zebra, Honeywell и Chainway проверяются читаемость команды и кода, работа в перчатках и эквивалентность поддерживаемых способов подтверждения.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="v3-card v3-tone-mint sklad-outcome" id="metrics">
+          <h3>Что измерять на пилоте</h3>
+          <p>Сопоставить время приёмки, число исправлений по документу и возвраты на предыдущий шаг. Для новых операторов отдельно сравнить время до первой самостоятельной приёмки.</p>
+        </div>
       </div>
     </section>
   </main>

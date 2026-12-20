@@ -289,6 +289,14 @@ p, li, a, button, small, span, strong { overflow-wrap: break-word; }
 .hero h1 em,
 .case-hero h1 em { color: var(--coral); font-style: normal; }
 
+.hero-qualification {
+  display: block;
+  margin-top: 16px;
+  font-size: clamp(17px, 2.15vw, 29px);
+  letter-spacing: -.025em;
+  line-height: 1.15;
+}
+
 .hero-lead {
   max-width: 650px;
   margin: 0;
